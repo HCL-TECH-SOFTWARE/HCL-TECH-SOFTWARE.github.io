@@ -2798,17 +2798,6 @@
     "topics": []
   },
   {
-    "name": "Setup_Assistant",
-    "description": "",
-    "url": "https://github.com/HCL-TECH-SOFTWARE/Setup_Assistant",
-    "private": false,
-    "fork": false,
-    "license": "Apache License 2.0",
-    "language": "Shell",
-    "languageColor": "#89e051",
-    "topics": []
-  },
-  {
     "name": "Agentic-AI-Resources",
     "description": "",
     "url": "https://github.com/HCL-TECH-SOFTWARE/Agentic-AI-Resources",
