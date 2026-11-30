@@ -2856,5 +2856,32 @@
     "language": "Not Identified",
     "languageColor": "#fff",
     "topics": []
+  },
+  {
+    "name": "dx-blueprint-react-components",
+    "description": "HCL DX Blueprint is a design system implemented in the HCL DX platform. It is designed to jumpstart the creation of new sites with scalability and ease of maintenance in mind.",
+    "url": "https://github.com/HCL-TECH-SOFTWARE/dx-blueprint-react-components",
+    "private": false,
+    "fork": false,
+    "license": "Apache License 2.0",
+    "language": "TypeScript",
+    "languageColor": "#2b7489",
+    "topics": [
+      "component-library",
+      "design-system",
+      "digital-experience",
+      "react"
+    ]
+  },
+  {
+    "name": "Terraform_Files_upload",
+    "description": "Terraform configurations and deployment automation scripts for provisioning HCL AppScan 360 infrastructure across Azure and GCP environments.",
+    "url": "https://github.com/HCL-TECH-SOFTWARE/Terraform_Files_upload",
+    "private": false,
+    "fork": false,
+    "license": "Apache License 2.0",
+    "language": "HCL",
+    "languageColor": "#fff",
+    "topics": []
   }
 ]
