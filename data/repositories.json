@@ -2821,14 +2821,22 @@
   },
   {
     "name": "hcl-universal-orchestrator-docker-compose",
-    "description": "",
+    "description": "HCL Universal Orchestrator (UnO) docker compose",
     "url": "https://github.com/HCL-TECH-SOFTWARE/hcl-universal-orchestrator-docker-compose",
     "private": false,
     "fork": false,
     "license": "Apache License 2.0",
     "language": "Shell",
     "languageColor": "#89e051",
-    "topics": []
+    "topics": [
+      "docker",
+      "docker-compose",
+      "hcl",
+      "universal-orchestrator",
+      "uno",
+      "podman",
+      "podman-compose"
+    ]
   },
   {
     "name": "couch-companion-ui",
