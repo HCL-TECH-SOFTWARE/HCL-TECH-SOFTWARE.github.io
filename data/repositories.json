@@ -2891,5 +2891,32 @@
     "language": "HCL",
     "languageColor": "#fff",
     "topics": []
+  },
+  {
+    "name": "HCL-Workload-Automation-Agentic",
+    "description": "AI Agents skills and MCP client configuration to work with HCL Workload Automation (HWA)",
+    "url": "https://github.com/HCL-TECH-SOFTWARE/HCL-Workload-Automation-Agentic",
+    "private": false,
+    "fork": false,
+    "license": "Apache License 2.0",
+    "language": "Not Identified",
+    "languageColor": "#fff",
+    "topics": []
+  },
+  {
+    "name": "HCL-Universal-Orchestrator-Agentic",
+    "description": "AI Agents skills and MCP client configuration to work with HCL Universal Orchestrator (UnO)",
+    "url": "https://github.com/HCL-TECH-SOFTWARE/HCL-Universal-Orchestrator-Agentic",
+    "private": false,
+    "fork": false,
+    "license": "Apache License 2.0",
+    "language": "Not Identified",
+    "languageColor": "#fff",
+    "topics": [
+      "agent-skill",
+      "hcl",
+      "mcp",
+      "universal-orchestrator"
+    ]
   }
 ]
